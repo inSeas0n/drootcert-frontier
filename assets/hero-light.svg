@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" width="900" height="320" role="img" aria-label="DroOtCert v1.0.0: Pure-Init Lean 4.37.0 Verification of Oracle-Based OT-DRO &amp; Wasserstein Mean-CVaR (arXiv:2608.03075 + arXiv:1505.05116)">
+  <defs>
+    <linearGradient id="dro-l-top" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1A73E8"/>
+      <stop offset="33%" stop-color="#EA4335"/>
+      <stop offset="66%" stop-color="#FABB05"/>
+      <stop offset="100%" stop-color="#00C86B"/>
+    </linearGradient>
+    <linearGradient id="dro-l-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F4F7FC"/>
+    </linearGradient>
+    <clipPath id="dro-l-clip">
+      <rect x="2" y="2" width="896" height="316" rx="18"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#dro-l-clip)">
+    <rect x="2" y="2" width="896" height="316" rx="18" fill="url(#dro-l-bg)" stroke="#DCE3EE" stroke-width="1.5"/>
+    <rect x="2" y="2" width="896" height="5" fill="url(#dro-l-top)"/>
+    <text x="32" y="47" font-family="'Google Sans Flex','Plus Jakarta Sans','Inter','Segoe UI',system-ui,sans-serif" font-size="30" font-weight="700" fill="#18202C">DroOtCert</text>
+    <rect x="200" y="24" width="74" height="26" rx="13" fill="#E8F0FE" stroke="#C5DAFC" stroke-width="1"/>
+    <text x="237" y="42" text-anchor="middle" font-family="'Google Sans Flex','Plus Jakarta Sans','Inter','Segoe UI',system-ui,sans-serif" font-size="13.5" font-weight="700" fill="#1A73E8">v1.0.0</text>
+    <rect x="284" y="24" width="214" height="26" rx="13" fill="#F3E8FF" stroke="#D8B4FE" stroke-width="1"/>
+    <text x="391" y="42" text-anchor="middle" font-family="'Google Sans Flex','Plus Jakarta Sans','Inter','Segoe UI',system-ui,sans-serif" font-size="13" font-weight="700" fill="#6D28D9">arXiv:2608.03075 · 1505.05116</text>
+    <rect x="508" y="24" width="136" height="26" rx="13" fill="#FEF3C7" stroke="#FCD34D" stroke-width="1"/>
+    <text x="576" y="42" text-anchor="middle" font-family="'Google Sans Flex','Plus Jakarta Sans','Inter','Segoe UI',system-ui,sans-serif" font-size="13.5" font-weight="700" fill="#92400E">OT-1 .. OT-10</text>
+    <rect x="654" y="24" width="160" height="26" rx="13" fill="#E6F8EF" stroke="#B6ECD0" stroke-width="1"/>
+    <text x="734" y="42" text-anchor="middle" font-family="'Google Sans Flex','Plus Jakarta Sans','Inter','Segoe UI',system-ui,sans-serif" font-size="13.5" font-weight="700" fill="#0D7A44">Pure-Init · 0 B GPU</text>
+    <text x="32" y="75" font-family="'Google Sans Flex','Plus Jakarta Sans','Inter','Segoe UI',system-ui,sans-serif" font-size="14" font-weight="500" fill="#465366">Oracle OT-DRO, Fractional-Knapsack Compression &amp; Wasserstein Mean-CVaR · ConstellationCore v1.9.0 (6/14 Pillars)</text>
+
+    <g transform="translate(32,94)">
+      <rect width="408" height="96" rx="14" fill="#FFFFFF" stroke="#DCE3EE" stroke-width="1.2"/>
+      <text x="18" y="26" font-family="'Google Sans Flex','Plus Jakarta Sans','Inter','Segoe UI',system-ui,sans-serif" font-size="12.5" font-weight="700" fill="#1A73E8">PALOMAR 5-KERNEL LEAN 4.37.0</text>
+      <text x="18" y="58" font-family="'Google Sans Flex','Plus Jakarta Sans','Inter','Segoe UI',system-ui,sans-serif" font-size="22" font-weight="700" fill="#18202C">135 Thms · 5/5 Kernels</text>
+      <text x="18" y="81" font-family="'Google Sans Flex','Plus Jakarta Sans','Inter','Segoe UI',system-ui,sans-serif" font-size="13" font-weight="500" fill="#505D70">33 [] + 102 [propext] · 54 pins · 17/17 neg fail</text>
+    </g>
+
+    <g transform="translate(460,94)">
+      <rect width="408" height="96" rx="14" fill="#FFFFFF" stroke="#DCE3EE" stroke-width="1.2"/>
+      <text x="18" y="26" font-family="'Google Sans Flex','Plus Jakarta Sans','Inter','Segoe UI',system-ui,sans-serif" font-size="12.5" font-weight="700" fill="#0D7A44">EXACT GOLDEN-VECTOR PARITY</text>
+      <text x="18" y="58" font-family="'Google Sans Flex','Plus Jakarta Sans','Inter','Segoe UI',system-ui,sans-serif" font-size="22" font-weight="700" fill="#18202C">144 / 144 Vectors (r = 1.0)</text>
+      <text x="18" y="81" font-family="'Google Sans Flex','Plus Jakarta Sans','Inter','Segoe UI',system-ui,sans-serif" font-size="13" font-weight="500" fill="#505D70">8 balanced families · 531 scalars · 0.0 drift</text>
+    </g>
+
+    <g transform="translate(32,204)">
+      <rect width="408" height="96" rx="14" fill="#FFFFFF" stroke="#DCE3EE" stroke-width="1.2"/>
+      <text x="18" y="26" font-family="'Google Sans Flex','Plus Jakarta Sans','Inter','Segoe UI',system-ui,sans-serif" font-size="12.5" font-weight="700" fill="#7C3AED">ORIGINAL CONTRIBUTIONS · RT1-RT4</text>
+      <text x="18" y="58" font-family="'Google Sans Flex','Plus Jakarta Sans','Inter','Segoe UI',system-ui,sans-serif" font-size="21" font-weight="700" fill="#18202C">Thm. 6 Piecewise + 6 &gt; 4 Atoms</text>
+      <text x="18" y="81" font-family="'Google Sans Flex','Plus Jakarta Sans','Inter','Segoe UI',system-ui,sans-serif" font-size="13" font-weight="500" fill="#505D70">Printed min refuted · Pythagorean 91/120 · RO Ch-1</text>
+    </g>
+
+    <g transform="translate(460,204)">
+      <rect width="408" height="96" rx="14" fill="#FFFFFF" stroke="#DCE3EE" stroke-width="1.2"/>
+      <text x="18" y="26" font-family="'Google Sans Flex','Plus Jakarta Sans','Inter','Segoe UI',system-ui,sans-serif" font-size="12.5" font-weight="700" fill="#C5221F">ANTI-GOODHART TRANSITIVE TCB</text>
+      <text x="18" y="58" font-family="'Google Sans Flex','Plus Jakarta Sans','Inter','Segoe UI',system-ui,sans-serif" font-size="22" font-weight="700" fill="#18202C">1.1912% Tier-1 (80 / 6,716)</text>
+      <text x="18" y="81" font-family="'Google Sans Flex','Plus Jakarta Sans','Inter','Segoe UI',system-ui,sans-serif" font-size="13" font-weight="500" fill="#505D70">CoreSpec + Types · Vendor 5,605 excluded · 0 delta</text>
+    </g>
+  </g>
+</svg>

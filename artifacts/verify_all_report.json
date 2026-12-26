@@ -1,0 +1,65 @@
+{
+  "schema_version": "drootcert.verify_all_report.v1",
+  "papers": [
+    "arXiv:2608.03075",
+    "arXiv:1505.05116"
+  ],
+  "gpu_vram_mib": 0,
+  "ollama_size_vram": 0,
+  "zero_gpu_verified": true,
+  "lean": {
+    "lake_build_rc": 0,
+    "verify_axioms_rc": 0,
+    "challenge_rc": 0,
+    "verify_axioms_pins": 135,
+    "verify_axioms_zero_axiom": 33,
+    "verify_axioms_propext_only": 102,
+    "challenge_pins": 54,
+    "challenge_examples": 20,
+    "golden_vectors_stdout_exact_match": true,
+    "neg_controls_total": 17,
+    "neg_controls_refuted": 17,
+    "passed": true
+  },
+  "golden_parity": {
+    "total_vectors": 144,
+    "matched_vectors": 144,
+    "scalar_comparisons": 531,
+    "agreement_rate": 1.0,
+    "pearson_r": 1.0,
+    "max_abs_drift": 0.0,
+    "passed": true
+  },
+  "redteam": {
+    "classes_total": 4,
+    "classes_passed": 4,
+    "passed": true
+  },
+  "channel1_ci_fallback": {
+    "verdict": "PASS_CHANNEL1_SNAPSHOT_AUDIT",
+    "external_writes": 0,
+    "host_sha256_invariant": true,
+    "passed": true
+  },
+  "dual_tcb": {
+    "normative_core_spec_loc": 41,
+    "types_loc": 39,
+    "transitive_tier1_spec_loc": 80,
+    "total_project_owned_loc": 6716,
+    "transitive_tier1_percent": 1.1912,
+    "vendored_canon_loc": 5605,
+    "full_repo_loc": 12321,
+    "self_test_passed": 21,
+    "self_test_total": 21,
+    "disk_receipt_parity": true,
+    "passed": true
+  },
+  "pins_and_comparator": {
+    "constellation_core_pin_ok": true,
+    "comparator_parity_ok": true,
+    "comparator_hash": "5c638aa146d5f39f165e2849056c9194808fd68e758c0c7c41ea81cf7a40d024",
+    "passed": true
+  },
+  "verdict": "PASS_ALL_VERIFICATION_GATES",
+  "passed": true
+}

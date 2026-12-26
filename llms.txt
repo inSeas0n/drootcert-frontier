@@ -1,0 +1,18 @@
+# DroOtCert — Pure-Init Lean 4.37.0 Verification of Oracle OT-DRO & Wasserstein Mean-CVaR (`arXiv:2608.03075` + `arXiv:1505.05116`)
+> Formal 5-pillar proofs (OT-1..OT-10), corrected piecewise Thm. 6 bound + printed-min counterexample, exact-rational Pythagorean n=2, N=3 (6 > 4 atoms) dual support tightness, stdlib Python engine (Alg. 5, Thm. 3 Knapsack, Alg. 6, Eq. 21 LP, Eq. 50 CVaR), 4-class red-team, and snapshot-only Channel-1 audit, consuming 6/14 pillars of verbatim ConstellationCore v1.9.0 (RatQ, LinAlg, FinSum, CertComb, WireJson, BugCert; 28 refs, 0 duplicates).
+> Author: Jordan D. Endres (Independent Researcher, Madison, WI, ORCID 0009-0007-1081-324X, https://jordanendres.com). AI: Gemini 4 Neon xHigh. Unaffiliated with paper authors, universities, Google/DeepMind/Alphabet, or Springer Nature.
+> Version: `v1.0.0` (local seal) | Canon: ConstellationCore v1.9.0 @ af9042a (Concept DOI 10.5281/zenodo.25448872)
+
+## Verified Metrics (0 B GPU, Ollama `size_vram == 0`)
+- Lean 4.37.0 (`lake_dir = "lean"`): 15 positive modules (14 project + 1 vendored `ConstellationCoreSingle.lean` v1.9.0; 0 Mathlib/sorry/native_decide)
+- Theorems: 135 project public (33 `[]`, 102 `[propext]`, 0 Classical.choice, 0 Quot.sound); 10 Tier-1 specs, 0 orphaned
+- Palomar `lean/Challenge.lean`: 20 `example`s, 54 `#guard_msgs` pins (22 `[]`, 32 `[propext]`); 5/5 kernels `KERNEL_PARANOID`
+- Golden parity: 144/144 balanced vectors across 8 families (531 scalars, `r = 1.0`, `max_abs_drift = 0.0`)
+- Anti-Goodhart Transitive Dual TCB (`0`-LOC delta vs `rc`): Tier-1 `CoreSpec + Types` 80 LOC (`1.1912% <= 5%` of 6,716 project LOC; `CoreSpec` 41 = `0.6105%`) + Tier-2 504 + Proofs 2,949 + Host 3,183; + 5,605 vendor = 12,321 (`0.6493%`); + 53 neg = 12,374
+- Controls: 10/10 `BugCert` slots; 17/17 `lean/neg/neg_01..17_*.lean` (`rc = 1`); 21/21 AST self-tests; 4/4 `RT1-RT4`; snapshot-only Channel-1 (`host_sha256_invariant = true`); `rc reuse-audit` `PIN_VERIFIED`
+
+## Key Repo-Relative Files
+- `lean/Challenge.lean`, `lean/VerifyAxioms.lean`, `lean/DroOtCert/Spec/CoreSpec.lean`, `lean/DroOtCert/Types.lean`
+- `lean/DroOtCert/{OTDualityAndCVaR,KnapsackCompression,BestResponseGap,DualSupportTightness,TangentCompressionAndGate,Compositional}.lean`
+- `python/{droot_engine,verify_parity,redteam_suite,channel1_connectome_audit}.py`, `python/tests/test_drootcert.py`
+- `docs/REPORT.md`, `docs/TRUSTED_BASE.md`, `scripts/verify_all.py`, `comparator.json`, `formalization.yaml`

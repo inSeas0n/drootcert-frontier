@@ -1,0 +1,26 @@
+name = "DroOtCert"
+version = "1.0.0"
+defaultTargets = ["DroOtCert", "Challenge", "VerifyAxioms", "emit_golden_vectors"]
+
+moreLeanArgs = ["-DwarningAsError=true", "-Dwarn.sorry=true"]
+
+[[lean_lib]]
+name = "Vendor"
+roots = ["Vendor.ConstellationCoreSingle"]
+
+[[lean_lib]]
+name = "DroOtCert"
+roots = ["DroOtCert"]
+globs = ["DroOtCert", "DroOtCert.Spec.+", "DroOtCert.+"]
+
+[[lean_lib]]
+name = "Challenge"
+roots = ["Challenge"]
+
+[[lean_lib]]
+name = "VerifyAxioms"
+roots = ["VerifyAxioms"]
+
+[[lean_exe]]
+name = "emit_golden_vectors"
+root = "EmitGoldenVectors"

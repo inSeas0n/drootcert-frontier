@@ -1,0 +1,155 @@
+{
+  "schema_version": "drootcert.redteam_report.v1",
+  "papers": [
+    "arXiv:2608.03075",
+    "arXiv:1505.05116"
+  ],
+  "gpu_vram_mib": 0,
+  "classes_total": 4,
+  "classes_passed": 4,
+  "classes": [
+    {
+      "class_id": "RT1_knapsack_n_plus_1_vs_lp",
+      "paper_ref": "arXiv:2608.03075 Thm. 3",
+      "sweeps": [
+        {
+          "n_samples": 10,
+          "rho": 0.59571627,
+          "expected_loss_2n": 1.36963586,
+          "expected_loss_n_plus_1": 1.6268503,
+          "expected_loss_naive_raw_gain": 1.54921666,
+          "active_atoms": 11,
+          "max_allowed_atoms": 11,
+          "lp_abs_diff": 0.0,
+          "dominates_2n": true,
+          "beats_naive_raw_gain": true,
+          "passed": true
+        },
+        {
+          "n_samples": 50,
+          "rho": 0.54697246,
+          "expected_loss_2n": 1.31510275,
+          "expected_loss_n_plus_1": 1.57337411,
+          "expected_loss_naive_raw_gain": 1.48896277,
+          "active_atoms": 51,
+          "max_allowed_atoms": 51,
+          "lp_abs_diff": 2.220446049250313e-16,
+          "dominates_2n": true,
+          "beats_naive_raw_gain": true,
+          "passed": true
+        },
+        {
+          "n_samples": 200,
+          "rho": 0.55893078,
+          "expected_loss_2n": 1.22563177,
+          "expected_loss_n_plus_1": 1.47124467,
+          "expected_loss_naive_raw_gain": 1.41065802,
+          "active_atoms": 201,
+          "max_allowed_atoms": 201,
+          "lp_abs_diff": 0.0,
+          "dominates_2n": true,
+          "beats_naive_raw_gain": true,
+          "passed": true
+        }
+      ],
+      "passed": true
+    },
+    {
+      "class_id": "RT2_remark3_exploiter_and_thm6_tangent",
+      "paper_ref": "arXiv:2608.03075 Thm. 4, Rem. 3, Thm. 6 (Corrected Piecewise Bound)",
+      "t_iterations": 80,
+      "x_bar": -0.013228,
+      "zeta_t_qbar": 0.013237,
+      "gap_pure_br_explosion": 0.963237,
+      "gap_tangent_compressed": 0.013245,
+      "thm6_corrected_piecewise_ub": 0.102904,
+      "tangent_lp_obj": 0.999991,
+      "tangent_active_atoms": 4,
+      "max_allowed_atoms": 5,
+      "erratum_witness": {
+        "kappa": "1/100",
+        "D": "1/1",
+        "zeta": "1/1",
+        "G_tan": "1/1",
+        "large_gap_regime": true,
+        "corrected_bound_holds": true,
+        "printed_literal_min_refuted": true
+      },
+      "passed": true
+    },
+    {
+      "class_id": "RT3_remark2_recovery_and_pythagorean_6gt4",
+      "paper_ref": "arXiv:2608.03075 Rem. 2, Lem. 5 & Lem. 14 Eq. 31",
+      "remark2_dual_expected_at_xrec": "1/1",
+      "remark2_worst_case_at_xrec": "2/1",
+      "remark2_risk_blowup_pct": 100.0,
+      "pythagorean_opt_6atom": "91/120",
+      "pythagorean_opt_float": 0.75833333,
+      "pythagorean_max_missing_vertex": 0.75277778,
+      "pythagorean_max_4atom": 0.73055556,
+      "boundary_candidates_checked": 975,
+      "strictly_suboptimal_gap": 0.00555556,
+      "passed": true
+    },
+    {
+      "class_id": "RT4_wasserstein_cvar_shift_and_equal_weight",
+      "paper_ref": "arXiv:1505.05116 Sec. 7.1-7.2 & Prop. 7.2",
+      "m_assets": 5,
+      "alpha": 0.2,
+      "rho_risk": 2.0,
+      "radii_swept": [
+        0.0,
+        0.01,
+        0.03,
+        0.08,
+        0.25,
+        2.0
+      ],
+      "results": [
+        {
+          "n_train": 30,
+          "n_trials": 10,
+          "saa_oos_mean_cvar": 0.432997,
+          "saa_oos_ci95": [
+            0.262562,
+            0.603431
+          ],
+          "dro_eps_0_08_oos_mean_cvar": 0.073982,
+          "dro_eps_0_08_oos_ci95": [
+            0.073982,
+            0.073982
+          ],
+          "reliability_eps_0": 0.0,
+          "reliability_eps_0_25": 1.0,
+          "equal_weight_l1_dist_eps_2_0": 0.0,
+          "dro_beats_saa": true,
+          "converged_equal_weight": true,
+          "passed": true
+        },
+        {
+          "n_train": 100,
+          "n_trials": 10,
+          "saa_oos_mean_cvar": 0.348692,
+          "saa_oos_ci95": [
+            0.271564,
+            0.425821
+          ],
+          "dro_eps_0_08_oos_mean_cvar": 0.073982,
+          "dro_eps_0_08_oos_ci95": [
+            0.073982,
+            0.073982
+          ],
+          "reliability_eps_0": 0.0,
+          "reliability_eps_0_25": 1.0,
+          "equal_weight_l1_dist_eps_2_0": 0.0,
+          "dro_beats_saa": true,
+          "converged_equal_weight": true,
+          "passed": true
+        }
+      ],
+      "passed": true
+    }
+  ],
+  "verdict": "PASS_ALL_4_REDTEAM_CLASSES",
+  "passed": true
+}

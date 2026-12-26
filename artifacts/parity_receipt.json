@@ -1,0 +1,61 @@
+{
+  "schema_version": "drootcert.parity_receipt.v1",
+  "papers": [
+    "arXiv:2608.03075",
+    "arXiv:1505.05116"
+  ],
+  "gpu_vram_mib": 0,
+  "total_vectors": 144,
+  "matched_vectors": 144,
+  "scalar_comparisons": 531,
+  "agreement_rate": 1.0,
+  "pearson_r": 1.0,
+  "max_abs_drift": 0.0,
+  "balanced_families": true,
+  "safe_json_int_verified": true,
+  "families": {
+    "F1_kantorovich_everett": {
+      "accept": 9,
+      "reject": 9,
+      "matched": 18
+    },
+    "F2_mean_cvar_holder": {
+      "accept": 9,
+      "reject": 9,
+      "matched": 18
+    },
+    "F3_knapsack_elimination": {
+      "accept": 9,
+      "reject": 9,
+      "matched": 18
+    },
+    "F4_greedy_compression": {
+      "accept": 9,
+      "reject": 9,
+      "matched": 18
+    },
+    "F5_best_response_gap": {
+      "accept": 9,
+      "reject": 9,
+      "matched": 18
+    },
+    "F6_remark3_exploiter": {
+      "accept": 9,
+      "reject": 9,
+      "matched": 18
+    },
+    "F7_pythagorean_tightness": {
+      "accept": 9,
+      "reject": 9,
+      "matched": 18
+    },
+    "F8_tangent_gate": {
+      "accept": 9,
+      "reject": 9,
+      "matched": 18
+    }
+  },
+  "mismatches": [],
+  "verdict": "PASS_EXACT_RATIONAL_PARITY",
+  "passed": true
+}

@@ -1,0 +1,53 @@
+{
+  "title": "DroOtCert: Pure-Init Lean 4.37.0 Verification of Oracle-Based Optimal Transport DRO, Fractional-Knapsack Compression & Wasserstein Mean-CVaR (arXiv:2608.03075 + arXiv:1505.05116)",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "publication_date": "2026-12-25",
+  "creators": [
+    {
+      "name": "Endres, Jordan D.",
+      "orcid": "0009-0007-1081-324X"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "description": "<p>Pure-<code>Init</code> Lean 4 (v4.37.0, 0 Mathlib, 0 <code>sorry</code>, 0 <code>native_decide</code>) formal verification and zero-dependency Python reference engine grounded in Guixian Chen, Salar Fattahi, and Soroosh Shafiee (<code>arXiv:2608.03075</code>) unified with Peyman Mohajerin Esfahani and Daniel Kuhn (<code>arXiv:1505.05116</code> / <em>Mathematical Programming</em> 2018). Consuming <strong>6/14 pillars</strong> of verbatim vendored <code>ConstellationCore v1.9.0</code> (<code>af9042a</code>: <code>RatQ</code>, <code>LinAlg</code>, <code>FinSum</code>, <code>CertComb</code>, <code>WireJson</code>, <code>BugCert</code>; 28 canon refs, 0 duplicates), <code>DroOtCert</code> certifies all five pillars (<code>OT-1..OT-10</code>): finite-support Kantorovich weak duality and Everett epsilon-optimality, Mean-CVaR Eq. (50) and Holder/equal-weight optimality, exact <code>2N</code>-to-Fractional-Knapsack elimination and universal greedy <code>(N+1)</code> dominance, Distributional Best-Response duality gap and Remark 3 trap, Fenchel-conjugate dual DRO and Remark 2 trap, the exact-rational Pythagorean <code>n=2, N=3</code> (<code>6 &gt; 4</code> atoms) dual support tightness realization, the corrected piecewise Theorem 6 tangent-compression bound with concrete counterexamples refuting the printed unconditional <code>min</code> typo, and the fail-closed empirical DRO diagnostic gate.</p><p>Across 15 positive Pure-<code>Init</code> Lean modules under <code>lean/</code> (14 project-owned + 1 vendored canon), the campaign proves <strong>135</strong> audited project-owned public theorems (<strong>33</strong> zero-axiom <code>[]</code>, <strong>102</strong> <code>[propext]</code>, 0 <code>Classical.choice</code>, 0 <code>Quot.sound</code>), <strong>20</strong> anonymous headline restatements with <strong>54</strong> <code>#guard_msgs</code> pins in <code>lean/Challenge.lean</code> replayed across <strong>5/5</strong> independent Lean 4 kernels, <strong>17/17</strong> lowercase failing negative controls, and <strong>144/144</strong> exact-rational golden vectors verified bit-for-bit against <code>python/droot_engine.py</code> (531 scalars, <code>r = 1.0</code>, <code>0.0</code> drift), alongside <strong>4/4</strong> red-team stress classes and a snapshot-only read-only Channel-1 Connectome audit. Anti-Goodhart Transitive Dual-TCB places Tier-1 (<code>CoreSpec + Types</code>) at <strong>1.1912%</strong> (80 / 6,716 project-owned LOC excluding 5,605 LOC vendored canon; 0-LOC delta vs <code>rc trust-audit boundary</code>).</p><p><strong>Attribution &amp; Non-Affiliation:</strong> Independent personal research by Jordan D. Endres (ORCID 0009-0007-1081-324X) with AI assistance from Gemini 4 Neon xHigh; all Lean proofs, negative controls, golden-vector parity checks, and 5-kernel replays were independently machine-verified. Not affiliated with, endorsed by, or sponsored by the authors of <code>arXiv:2608.03075</code> or <code>arXiv:1505.05116</code>, University of Michigan, Cornell University, TU Delft, EPFL, Google LLC, Google DeepMind, Alphabet Inc., or Springer Nature / Nature Portfolio. Code is licensed MIT, data/receipts CC0-1.0, and documentation CC-BY-4.0.</p>",
+  "keywords": [
+    "distributionally robust optimization",
+    "optimal transport",
+    "Wasserstein metric",
+    "fractional knapsack",
+    "conditional value at risk",
+    "Lean 4",
+    "formal verification",
+    "ConstellationCore",
+    "Palomar"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://jordanendres.com",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.25448872",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/s10107-017-1172-1",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/2608.03075",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://arxiv.org/abs/1505.05116",
+      "relation": "references",
+      "scheme": "url"
+    }
+  ]
+}

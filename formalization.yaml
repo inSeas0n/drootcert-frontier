@@ -1,0 +1,165 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/v0.4.schema.json
+version: "v0.4"
+
+project:
+  name: "DroOtCert: Pure-Init Lean 4.37.0 Verification of Oracle-Based OT-DRO & Wasserstein Mean-CVaR (arXiv:2608.03075 + arXiv:1505.05116)"
+  description: >-
+    Pure Init-only Lean 4 (v4.37.0, 0 Mathlib, 0 sorry, 0 native_decide, 0 Classical.choice,
+    0 Quot.sound, axioms <= {propext}) formal verification and zero-dependency Python reference
+    engine for Guixian Chen, Salar Fattahi, and Soroosh Shafiee (arXiv:2608.03075), "Oracle-Based
+    Distributionally Robust Optimization under Optimal Transport Ambiguity Sets", unified with
+    Peyman Mohajerin Esfahani and Daniel Kuhn (arXiv:1505.05116 / Mathematical Programming 2018).
+    Consumes verbatim vendored ConstellationCore v1.9.0 (af9042a; 6/14 pillars: RatQ, LinAlg,
+    FinSum, CertComb, WireJson, BugCert; 28 canon refs, 0 duplicates) across 15 positive Lean
+    modules (14 project-owned + 1 vendored canon), proving 135 audited project-owned public
+    theorems (33 [], 102 [propext]), restating 20 anonymous headline examples with 54 #guard_msgs
+    axiom pins in lean/Challenge.lean, refuting 17/17 lowercase negative controls, verifying
+    144/144 exact-rational golden vectors bit-for-bit against python/droot_engine.py (531 scalars,
+    r = 1.0, 0.0 drift), certifying the corrected piecewise Theorem 6 bound (+ counterexamples to
+    the printed unconditional min) and the exact-rational Pythagorean n=2, N=3 (6 > 4 atoms) dual
+    support tightness realization, enforcing Transitive Tier-1 Dual-TCB at 1.1912% (80 / 6,716
+    project LOC ex-vendor; 0-LOC delta vs rc), and executing 4/4 red-team classes plus a
+    snapshot-only Channel-1 Connectome audit (0 writes, 0 B GPU). Independent personal research by
+    Jordan D. Endres with AI assistance from Gemini 4 Neon xHigh; not affiliated with, endorsed by,
+    or sponsored by the paper authors, University of Michigan, Cornell University, TU Delft, EPFL,
+    Google LLC, Google DeepMind, Alphabet Inc., or Springer Nature / Nature Portfolio.
+  authors:
+    - "Jordan D. Endres"
+  responsible_maintainers:
+    - "Jordan D. Endres"
+  license: "MIT AND CC0-1.0 AND CC-BY-4.0"
+
+classification:
+  arxiv:
+    - "math.OC"
+    - "stat.CO"
+    - "cs.LO"
+    - "cs.DS"
+  msc2020:
+    - "90C15"
+    - "90C47"
+    - "49Q22"
+    - "68V15"
+
+sources:
+  - title: "Oracle-Based Distributionally Robust Optimization under Optimal Transport Ambiguity Sets"
+    authors:
+      - "Guixian Chen"
+      - "Salar Fattahi"
+      - "Soroosh Shafiee"
+    id: "https://arxiv.org/abs/2608.03075"
+    type: "article"
+    location: "Propositions 1-2, Theorems 1-6, Lemmas 5 & 14 (Eq. 31), Algorithms 1-6, Remarks 2, 3, 5, Eq. 14, Eq. 18, Eq. 21"
+    relationship: "formalizes"
+    license: "arXiv"
+    author_endorsed: false
+  - title: "Data-driven distributionally robust optimization using the Wasserstein metric: performance guarantees and tractable reformulations"
+    authors:
+      - "Peyman Mohajerin Esfahani"
+      - "Daniel Kuhn"
+    id: "https://arxiv.org/abs/1505.05116"
+    type: "article"
+    location: "Theorem 4.2, Corollary 5.1, Section 7.1 Eq. 50, Proposition 7.2"
+    relationship: "formalizes"
+    license: "arXiv"
+    author_endorsed: false
+
+related_formalizations:
+  - name: "ConstellationCore v1.9.0"
+    url: "https://doi.org/10.5281/zenodo.25448872"
+    relationship: "builds-on"
+  - name: "Palomar Multi-Kernel Challenge Convention (passive-quantum-memory)"
+    url: "https://github.com/pmhayden/passive-quantum-memory"
+    relationship: "other"
+  - name: "FDRCert-Frontier"
+    url: "https://doi.org/10.5281/zenodo.25407629"
+    relationship: "other"
+  - name: "StatCert-Frontier"
+    url: "https://doi.org/10.5281/zenodo.25323449"
+    relationship: "other"
+
+automation:
+  ai_assisted: true
+  ai_tools:
+    - "Gemini 4 Neon xHigh (Antigravity)"
+  human_verified_statement: true
+
+status:
+  completion: "complete"
+  lean_pos_files: 15
+  notes: >-
+    15 positive Lean 4.37.0 modules (14 project-owned + 1 verbatim vendored
+    ConstellationCoreSingle.lean v1.9.0 @ af9042a), 17 lowercase negative controls in lean/neg/,
+    zero-dep stdlib Python python/droot_engine.py + python/verify_parity.py + python/redteam_suite.py
+    + python/channel1_connectome_audit.py, and python/tests/test_drootcert.py.
+    lean/VerifyAxioms.lean audits all 135 project-owned public theorems (33 [], 102 [propext],
+    0 Classical.choice, 0 Quot.sound). lean/Challenge.lean restates 20 anonymous headline examples
+    and axiom-pins 54 domain theorems (22 [], 32 [propext]).
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+    - "propext"
+  lean_toolchain: "leanprover/lean4:v4.37.0"
+  challenge_file: "lean/Challenge.lean"
+  verification_command: "python scripts/verify_all.py --strict"
+  main_results:
+    - declaration: "DroOtCert.OTDualityAndCVaR.kantorovich_weak_duality_general"
+      file: "lean/DroOtCert/OTDualityAndCVaR.lean"
+      sorry_count: 0
+    - declaration: "DroOtCert.OTDualityAndCVaR.everett_eps_optimality"
+      file: "lean/DroOtCert/OTDualityAndCVaR.lean"
+      sorry_count: 0
+    - declaration: "DroOtCert.OTDualityAndCVaR.mean_cvar_eq50_reformulation"
+      file: "lean/DroOtCert/OTDualityAndCVaR.lean"
+      sorry_count: 0
+    - declaration: "DroOtCert.OTDualityAndCVaR.holder_and_simplex_floor_general"
+      file: "lean/DroOtCert/OTDualityAndCVaR.lean"
+      sorry_count: 0
+    - declaration: "DroOtCert.OTDualityAndCVaR.equal_weight_unique_attainment"
+      file: "lean/DroOtCert/OTDualityAndCVaR.lean"
+      sorry_count: 0
+    - declaration: "DroOtCert.KnapsackCompression.knapsack_elimination_feasible_and_box"
+      file: "lean/DroOtCert/KnapsackCompression.lean"
+      sorry_count: 0
+    - declaration: "DroOtCert.KnapsackCompression.greedyPack_dominates_any_feasible"
+      file: "lean/DroOtCert/KnapsackCompression.lean"
+      sorry_count: 0
+    - declaration: "DroOtCert.KnapsackCompression.greedyPack_active_atoms_le_n_plus_1"
+      file: "lean/DroOtCert/KnapsackCompression.lean"
+      sorry_count: 0
+    - declaration: "DroOtCert.BestResponseGap.thm4_distributional_best_response_gap"
+      file: "lean/DroOtCert/BestResponseGap.lean"
+      sorry_count: 0
+    - declaration: "DroOtCert.BestResponseGap.remark3_exploitable_br_gap"
+      file: "lean/DroOtCert/BestResponseGap.lean"
+      sorry_count: 0
+    - declaration: "DroOtCert.DualSupportTightness.fenchel_conjugate_weak_duality_general"
+      file: "lean/DroOtCert/DualSupportTightness.lean"
+      sorry_count: 0
+    - declaration: "DroOtCert.DualSupportTightness.remark2_two_step_recovery_trap"
+      file: "lean/DroOtCert/DualSupportTightness.lean"
+      sorry_count: 0
+    - declaration: "DroOtCert.DualSupportTightness.pythagorean_unique_optimal_split"
+      file: "lean/DroOtCert/DualSupportTightness.lean"
+      sorry_count: 0
+    - declaration: "DroOtCert.DualSupportTightness.pythagorean_missing_vertex_strictly_suboptimal"
+      file: "lean/DroOtCert/DualSupportTightness.lean"
+      sorry_count: 0
+    - declaration: "DroOtCert.TangentCompressionAndGate.thm5_restricted_dual_gap_mono"
+      file: "lean/DroOtCert/TangentCompressionAndGate.lean"
+      sorry_count: 0
+    - declaration: "DroOtCert.TangentCompressionAndGate.thm6_corrected_piecewise_bound"
+      file: "lean/DroOtCert/TangentCompressionAndGate.lean"
+      sorry_count: 0
+    - declaration: "DroOtCert.TangentCompressionAndGate.thm6_literal_min_typo_refuted"
+      file: "lean/DroOtCert/TangentCompressionAndGate.lean"
+      sorry_count: 0
+    - declaration: "DroOtCert.TangentCompressionAndGate.checkDroGate_iff_spec"
+      file: "lean/DroOtCert/TangentCompressionAndGate.lean"
+      sorry_count: 0
+    - declaration: "DroOtCert.Compositional.drootcert_five_pillar_crown"
+      file: "lean/DroOtCert/Compositional.lean"
+      sorry_count: 0
+    - declaration: "DroOtCert.drootcert_frontier_complete_pack"
+      file: "lean/DroOtCert.lean"
+      sorry_count: 0

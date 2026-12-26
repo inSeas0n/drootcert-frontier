@@ -1,0 +1,42 @@
+{
+  "@context": "https://w3id.org/codemeta/3.0",
+  "@type": "SoftwareSourceCode",
+  "name": "DroOtCert: Pure-Init Lean 4.37.0 Verification of Oracle-Based Optimal Transport DRO, Fractional-Knapsack Compression & Wasserstein Mean-CVaR (arXiv:2608.03075 + arXiv:1505.05116)",
+  "version": "1.0.0",
+  "datePublished": "2026-12-25",
+  "dateModified": "2026-12-25",
+  "license": [
+    "https://spdx.org/licenses/MIT",
+    "https://spdx.org/licenses/CC0-1.0",
+    "https://spdx.org/licenses/CC-BY-4.0"
+  ],
+  "codeRepository": "https://github.com/inSeas0n/drootcert-frontier",
+  "url": "https://jordanendres.com",
+  "programmingLanguage": [
+    "Lean 4",
+    "Python"
+  ],
+  "runtimePlatform": "Lean 4.37.0 (Pure Init) + Python 3 (stdlib only, 0 B GPU)",
+  "author": [
+    {
+      "@type": "Person",
+      "@id": "https://orcid.org/0009-0007-1081-324X",
+      "givenName": "Jordan D.",
+      "familyName": "Endres",
+      "email": "jdendres93@gmail.com",
+      "url": "https://jordanendres.com"
+    }
+  ],
+  "keywords": [
+    "distributionally robust optimization",
+    "optimal transport",
+    "Wasserstein metric",
+    "fractional knapsack",
+    "conditional value at risk",
+    "Lean 4",
+    "formal verification",
+    "ConstellationCore",
+    "Palomar"
+  ],
+  "description": "Pure-Init Lean 4 (v4.37.0, 0 Mathlib, 0 sorry) formal verification and zero-dependency Python reference engine for Chen, Fattahi & Shafiee (arXiv:2608.03075) and Mohajerin Esfahani & Kuhn (arXiv:1505.05116 / Math. Prog. 2018) consuming verbatim ConstellationCore v1.9.0 (af9042a; 6/14 pillars: RatQ, LinAlg, FinSum, CertComb, WireJson, BugCert; 28 refs, 0 duplicates): 135 project-owned public theorems (33 zero-axiom [], 102 [propext], 0 Classical.choice, 0 Quot.sound), 20 Challenge.lean examples / 54 axiom pins (5/5 Palomar kernels), corrected piecewise Thm. 6 bound + printed-min refutation, exact-rational Pythagorean n=2, N=3 (6 > 4 atoms) dual support tightness, 144/144 balanced golden vectors verified bit-for-bit against python/droot_engine.py (531 scalars, r = 1.0, 0.0 drift), 4/4 red-team classes, snapshot-only Channel-1 Connectome audit, 17/17 lowercase neg/ refutations, 21/21 AST self-tests, and 1.1912% Transitive Tier-1 Dual-TCB (80 / 6,716 project LOC; 12,321 positive full-repo LOC, 0.6493%; 0-LOC delta vs rc). Independent personal research by Jordan D. Endres with AI assistance from Gemini 4 Neon xHigh; not affiliated with, endorsed by, or sponsored by the paper authors, University of Michigan, Cornell University, TU Delft, EPFL, Google LLC, Google DeepMind, Alphabet Inc., or Springer Nature / Nature Portfolio."
+}

@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "package": "ConstellationCore",
+  "version": "1.9.0",
+  "tag": "v1.9.0",
+  "tag_commit": "af9042a54fdfe9878058fc64f154ba6104394f71",
+  "concept_doi": "10.5281/zenodo.25448872",
+  "prior_version_doi": "10.5281/zenodo.25642332",
+  "source_repo": "https://github.com/inSeas0n/constellation-core",
+  "vendored_path": "lean/Vendor/ConstellationCoreSingle.lean",
+  "bytes": 310459,
+  "lines": 6957,
+  "sha256": "9b57124608f46be2f360ac83cadcaab0e515cf2583e1e3532508c29244c13db1",
+  "pillars_consumed": [
+    "ConstellationCore.RatQ",
+    "ConstellationCore.LinAlg",
+    "ConstellationCore.FinSum",
+    "ConstellationCore.CertComb",
+    "ConstellationCore.WireJson",
+    "ConstellationCore.BugCert"
+  ],
+  "anti_goodhart_policy": "Excluded verbatim from project-owned Tier-1 denominator; reported transparently in Stratum 5 of 5-strata repo sum."
+}

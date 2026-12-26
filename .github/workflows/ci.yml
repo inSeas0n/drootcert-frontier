@@ -1,0 +1,58 @@
+name: DroOtCert CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    env:
+      CUDA_VISIBLE_DEVICES: "-1"
+      ELAN_NO_UPDATE: "1"
+      PYTHONUTF8: "1"
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install elan & Lean 4.37.0
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain leanprover/lean4:v4.37.0
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+
+      - name: Build Pure-Init Lean 4.37.0 tower, neg controls & golden vectors
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd lean
+          lake build
+          lake env lean -D warningAsError=true -D warn.sorry=true VerifyAxioms.lean
+          lake env lean -D warningAsError=true -D warn.sorry=true Challenge.lean
+          lake exe emit_golden_vectors --stdout | diff -u ../artifacts/golden_vectors.json -
+          for f in neg/neg_*.lean; do
+            if out=$(lake env lean -D warningAsError=true -D warn.sorry=true "$f" 2>&1); then
+              echo "ERROR: negative control $f unexpectedly passed!"
+              exit 1
+            fi
+            echo "$out" | grep -Eqi "proved that the proposition|does not match generated message"
+          done
+
+      - name: Set up Python & uv
+        uses: astral-sh/setup-uv@v5
+
+      - name: Run ruff, ty, pytest, parity, red-team, Dual-TCB & verify_all
+        shell: bash
+        run: |
+          set -euo pipefail
+          uv run --no-project --with ruff ruff check --no-cache python/ scripts/
+          uv run --no-project --with ty ty check python/droot_engine.py python/verify_parity.py python/redteam_suite.py python/channel1_connectome_audit.py scripts/
+          uv run --no-project --with pytest pytest python/tests/ -v -p no:cacheprovider
+          python3 -B python/verify_parity.py --strict
+          python3 -B python/redteam_suite.py --strict
+          python3 -B python/channel1_connectome_audit.py --read-only --fallback
+          python3 -B scripts/trust_audit.py --self-test --pretty
+          python3 -B scripts/verify_all.py --strict --skip-lean-build
+          sha256sum -c SHA256SUMS.txt

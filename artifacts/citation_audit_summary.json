@@ -1,0 +1,86 @@
+{
+  "schema": "drootcert.citation_audit_summary.v1",
+  "manuscript": "docs/REPORT.md",
+  "tool": "citation-checker (check_existence.py)",
+  "parse_model": "gemini-4-neon-xhigh",
+  "compare_model": "gemini-4-neon-xhigh",
+  "ok": true,
+  "passed": true,
+  "total_references": 6,
+  "correct": 6,
+  "minor_inconsistency": 0,
+  "major_inconsistency": 0,
+  "skipped": 0,
+  "fabricated_references": 0,
+  "unresolved_count": 0,
+  "needs_web_search": 0,
+  "citations_extracted": 23,
+  "references": [
+    {
+      "ref_id": "ref-1",
+      "status": "CORRECT",
+      "matched_source": "openalex",
+      "openalex_id": "W7172518821",
+      "crossref_doi": "10.48550/arxiv.2608.03075",
+      "arxiv_id": "2608.03075",
+      "title": "Oracle-Based Distributionally Robust Optimization under Optimal Transport Ambiguity Sets",
+      "year": "2026",
+      "discrepancies": []
+    },
+    {
+      "ref_id": "ref-2",
+      "status": "CORRECT",
+      "matched_source": "openalex",
+      "openalex_id": "W1712265143",
+      "crossref_doi": "10.1007/s10107-017-1172-1",
+      "arxiv_id": null,
+      "title": "Data-driven distributionally robust optimization using the Wasserstein metric: performance guarantees and tractable reformulations",
+      "year": "2018",
+      "discrepancies": []
+    },
+    {
+      "ref_id": "ref-3",
+      "status": "CORRECT",
+      "matched_source": "openalex",
+      "openalex_id": "W1647779468",
+      "crossref_doi": "10.21314/jor.2000.038",
+      "arxiv_id": null,
+      "title": "Optimization of conditional value-at-risk",
+      "year": "2000",
+      "discrepancies": []
+    },
+    {
+      "ref_id": "ref-4",
+      "status": "CORRECT",
+      "matched_source": "openalex",
+      "openalex_id": "W3178506813",
+      "crossref_doi": "10.1007/978-3-030-79876-5_37",
+      "arxiv_id": null,
+      "title": "The Lean 4 Theorem Prover and Programming Language",
+      "year": "2021",
+      "discrepancies": []
+    },
+    {
+      "ref_id": "ref-5",
+      "status": "CORRECT",
+      "matched_source": "openalex",
+      "openalex_id": "W2069277547",
+      "crossref_doi": "10.1287/opre.11.3.399",
+      "arxiv_id": null,
+      "title": "Generalized Lagrange Multiplier Method for Solving Problems of Optimum Allocation of Resources",
+      "year": "1963",
+      "discrepancies": []
+    },
+    {
+      "ref_id": "ref-6",
+      "status": "CORRECT",
+      "matched_source": "openalex",
+      "openalex_id": "W1985077192",
+      "crossref_doi": "10.2140/pjm.1958.8.171",
+      "arxiv_id": null,
+      "title": "On general minimax theorems",
+      "year": "1958",
+      "discrepancies": []
+    }
+  ]
+}

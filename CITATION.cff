@@ -1,0 +1,51 @@
+cff-version: 1.2.0
+message: "If you use DroOtCert or its Pure-Init Lean 4.37.0 Optimal Transport DRO proofs and zero-dependency Python engine, please cite it as below."
+type: software
+title: "DroOtCert: Pure-Init Lean 4.37.0 Verification of Oracle-Based Optimal Transport DRO, Fractional-Knapsack Compression & Wasserstein Mean-CVaR (arXiv:2608.03075 + arXiv:1505.05116)"
+version: "1.0.0"
+date-released: "2026-12-25"
+license:
+  - "MIT"
+  - "CC0-1.0"
+  - "CC-BY-4.0"
+repository-code: "https://github.com/inSeas0n/drootcert-frontier"
+url: "https://jordanendres.com"
+authors:
+  - family-names: "Endres"
+    given-names: "Jordan D."
+    email: "jdendres93@gmail.com"
+    orcid: "https://orcid.org/0009-0007-1081-324X"
+keywords:
+  - "distributionally robust optimization"
+  - "optimal transport"
+  - "Wasserstein metric"
+  - "fractional knapsack"
+  - "conditional value at risk"
+  - "Lean 4"
+  - "formal verification"
+  - "ConstellationCore"
+  - "Palomar"
+abstract: >-
+  Pure-Init Lean 4 (v4.37.0, 0 Mathlib, 0 sorry, 0 native_decide) formal verification and
+  zero-dependency Python standard-library reference engine for Guixian Chen, Salar Fattahi,
+  and Soroosh Shafiee (arXiv:2608.03075), "Oracle-Based Distributionally Robust Optimization
+  under Optimal Transport Ambiguity Sets", unified with Peyman Mohajerin Esfahani and Daniel
+  Kuhn (arXiv:1505.05116 / Mathematical Programming 2018), "Data-driven Distributionally
+  Robust Optimization Using the Wasserstein Metric". Consumes verbatim vendored
+  ConstellationCore v1.9.0 (af9042a; 6/14 pillars: RatQ, LinAlg, FinSum, CertComb, WireJson,
+  BugCert; 28 canon refs, 0 duplicates) across five formal pillars (OT-1..OT-10), proving 135
+  audited project-owned public theorems (33 zero-axiom [], 102 [propext], 0 Classical.choice,
+  0 Quot.sound), 20 anonymous Challenge.lean examples with 54 #guard_msgs axiom pins replayed
+  across 5/5 independent Lean 4 kernels, 17/17 lowercase failing negative controls, and
+  144/144 balanced Lean-emitted golden vectors verified bit-for-bit against python/droot_engine.py
+  (531 scalars, r = 1.0, 0.0 drift). Includes two original machine-verified mathematical
+  contributions: (1) the corrected piecewise Theorem 6 tangent-compression bound and concrete
+  counterexamples refuting the printed unconditional min typo in arXiv:2608.03075 Theorem 6,
+  and (2) the first exact-rational Pythagorean realization of dual support tightness
+  N + n + 1 > N + 1 (n = 2, N = 3 -> 6 > 4 atoms). Enforces Anti-Goodhart Transitive Dual-TCB
+  Tier-1 at 1.1912% (80 / 6,716 project-owned LOC excluding 5,605 LOC vendored canon; 0-LOC
+  delta vs rc), 4/4 red-team stress classes, and a snapshot-only read-only Channel-1 Connectome
+  audit (0 writes, 0 B GPU). Independent personal research by Jordan D. Endres with AI assistance
+  from Gemini 4 Neon xHigh; not affiliated with, endorsed by, or sponsored by the authors of
+  arXiv:2608.03075 or arXiv:1505.05116, University of Michigan, Cornell University, TU Delft,
+  EPFL, Google LLC, Google DeepMind, Alphabet Inc., or Springer Nature / Nature Portfolio.
