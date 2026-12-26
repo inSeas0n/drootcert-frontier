@@ -1,4 +1,5 @@
 # DroOtCert — Pure-Init Lean 4.37.0 Verification of Oracle OT-DRO & Wasserstein Mean-CVaR (`arXiv:2608.03075` + `arXiv:1505.05116`)
+> DOI (`v1.0.0`): 10.5281/zenodo.25647767 (Concept 25647766)
 > Formal 5-pillar proofs (OT-1..OT-10), corrected piecewise Thm. 6 bound + printed-min counterexample, exact-rational Pythagorean n=2, N=3 (6 > 4 atoms) dual support tightness, stdlib Python engine (Alg. 5, Thm. 3 Knapsack, Alg. 6, Eq. 21 LP, Eq. 50 CVaR), 4-class red-team, and snapshot-only Channel-1 audit, consuming 6/14 pillars of verbatim ConstellationCore v1.9.0 (RatQ, LinAlg, FinSum, CertComb, WireJson, BugCert; 28 refs, 0 duplicates).
 > Author: Jordan D. Endres (Independent Researcher, Madison, WI, ORCID 0009-0007-1081-324X, https://jordanendres.com). AI: Gemini 4 Neon xHigh. Unaffiliated with paper authors, universities, Google/DeepMind/Alphabet, or Springer Nature.
 > Version: `v1.0.0` (local seal) | Canon: ConstellationCore v1.9.0 @ af9042a (Concept DOI 10.5281/zenodo.25448872)
